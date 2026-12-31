@@ -1,0 +1,4 @@
+# Production needs an approver (#3053). A PR that changes overlays/prod/ (the pipeline's prod PR) waits for
+# a member of the approvers team; the staging bump in base/ has no code owner and merges with no review.
+# publish:github sets requireCodeOwnerReviews with zero required approvals and gives the team push access.
+/overlays/prod/ @uFawkes/approvers
