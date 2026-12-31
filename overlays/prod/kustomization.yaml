@@ -47,4 +47,4 @@ patches:
           - name: ghcr-pull
 images:
   - name: ghcr.io/paruff/invoices-fawkes-path
-    newTag: "336cffe"
+    newTag: "5b8cbf2"
