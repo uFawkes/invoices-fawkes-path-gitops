@@ -45,3 +45,6 @@ patches:
         path: /imagePullSecrets
         value:
           - name: ghcr-pull
+images:
+  - name: ghcr.io/paruff/invoices-fawkes-path
+    newTag: "336cffe"
