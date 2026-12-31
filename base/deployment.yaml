@@ -81,7 +81,7 @@ spec:
       containers:
         - name: invoices-fawkes-path
           # The pipeline pushes here whoever owns the repo, and rewrites only this name.
-          image: ghcr.io/paruff/invoices-fawkes-path:unbuilt
+          image: ghcr.io/paruff/invoices-fawkes-path:336cffe
           imagePullPolicy: Always
           ports:
             - name: http
